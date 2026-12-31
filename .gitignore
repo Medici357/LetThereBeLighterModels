@@ -33,3 +33,4 @@ wandb/
 build/
 dist/
 *.egg-info/
+/data
